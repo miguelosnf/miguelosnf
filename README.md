@@ -49,14 +49,11 @@ Atualmente, estou estudando:
 ## Estatísticas do GitHub
 
 <div align="center">
-<img height="160em" src="https://github-readme-stats.vercel.app/api?username=SEU-USUARIO&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub">
+<img height="160em" src="https://github-readme-stats.vercel.app/api?username=miguelosnf&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub">
   <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU-USUARIO&layout=compact&langs_count=7&theme=tokyonight" alt="Linguagens mais utilizadas">
 </div>
 
 ## Contato
-
-- **GitHub:** [github.com/miguelsonf](https://github.com/miguelosnf)
-
 
 
 - **E-mail:** [miguelosnf@email.com](mailto:miguelosnf@email.com)
